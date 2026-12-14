@@ -17,6 +17,11 @@ GameObject:
   - component: {fileID: 5246377928646659585}
   - component: {fileID: 1802140841043303840}
   - component: {fileID: 5073942655184355900}
+  - component: {fileID: 9035573102368851750}
+  - component: {fileID: 8748748567927447184}
+  - component: {fileID: 4025199791906242432}
+  - component: {fileID: 7874990275674032753}
+  - component: {fileID: 7293977929764169791}
   m_Layer: 0
   m_Name: Clary
   m_TagString: Player
@@ -229,3 +234,75 @@ MonoBehaviour:
   attackCooldown: 0.5
   attackDuration: 0.5
   attackWindup: 0.2
+--- !u!114 &9035573102368851750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4866135926920240998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8edb8c443e43d6c4b8a710eb7922efca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  runeDuration: 30
+  runeCooldown: 15
+  maxActiveRunes: 2
+--- !u!114 &8748748567927447184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4866135926920240998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14f5d8a4fe6ab2241b79fec0d577e959, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  healAmount: 25
+--- !u!114 &4025199791906242432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4866135926920240998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7730e3d0636fcc46b93a51199eb2bf0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speedPercentage: 35
+--- !u!114 &7874990275674032753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4866135926920240998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b279726d0ca489418e7f462b779b385, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  strengthPercentage: 35
+--- !u!114 &7293977929764169791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4866135926920240998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea772638200227f4ca4ef04c964bd6d9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  healthRunePrefab: {fileID: 7507717004051945993, guid: 0a0764538fa724257a9c7720ef82218a, type: 3}
+  speedRunePrefab: {fileID: 5377905708257326441, guid: 6c510ed739ba24e11904016a64e8e459, type: 3}
+  strengthRunePrefab: {fileID: 7375142900132599254, guid: fef13c52b9a6f4097ba2b8471ce7036e, type: 3}
+  visualOffset: {x: 0, y: 0.4, z: 0}
+  visualScale: 1
+  defaultDuration: 2
