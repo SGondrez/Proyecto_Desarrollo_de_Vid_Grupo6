@@ -42,6 +42,9 @@ public class RuneManager : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f)
+            return;
+
         CheckExpiredRunes();
 
         if (Input.GetKeyDown(KeyCode.Alpha1))

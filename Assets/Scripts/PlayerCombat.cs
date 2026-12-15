@@ -38,6 +38,10 @@ public class PlayerCombat : MonoBehaviour
 
     void LateUpdate()
     {
+
+        if (Time.timeScale == 0f)
+            return;
+
         // Impedir ataques si Clary ha muerto.
         if (health.IsDead)
         {

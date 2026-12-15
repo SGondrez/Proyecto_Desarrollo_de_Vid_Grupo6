@@ -219,6 +219,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2704687169486801445, guid: db7a9efaed437c64a9a2e2770f853061, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3309125087519767756, guid: db7a9efaed437c64a9a2e2770f853061, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -462,6 +466,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 87530630992496947, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 87530630992496947, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -561,6 +569,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1364313787184934616, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2360380007176347415, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_CullTransparentMesh
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2834692780671960434, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+    - target: {fileID: 2834692780671960434, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3316962403852970406, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1
@@ -592,6 +616,26 @@ PrefabInstance:
     - target: {fileID: 3316962403852970406, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4382021421447688926, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Interactable
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4382021421447688926, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4382021421447688926, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 19558789}
+    - target: {fileID: 4884428823545237032, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Color.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5681143144933323989, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
+      propertyPath: m_Colors.m_DisabledColor.a
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7530895726417080108, guid: 44b14e96a2d0457448a29f6413208158, type: 3}
       propertyPath: m_UVRect.width
