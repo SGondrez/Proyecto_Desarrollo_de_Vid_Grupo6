@@ -25,6 +25,12 @@ public class PlayerCombat : MonoBehaviour
     private float damageTime;
     private float attackEndTime;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource swordAudio;
+
+
+    
+
     void Awake()
     {
         animator = GetComponent<Animator>();
@@ -81,6 +87,12 @@ public class PlayerCombat : MonoBehaviour
 
     void StartAttack()
     {
+
+        if (swordAudio != null && swordAudio.clip != null)
+        {
+            swordAudio.PlayOneShot(swordAudio.clip);
+        }
+        
         // Obtener la ultima direccion de Clary.
         float x = animator.GetFloat("LastX");
         float y = animator.GetFloat("LastY");

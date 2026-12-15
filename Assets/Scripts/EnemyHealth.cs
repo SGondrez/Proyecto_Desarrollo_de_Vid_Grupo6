@@ -48,6 +48,9 @@ public class EnemyHealth : MonoBehaviour
 
     void Die()
     {
+
+        GetComponent<EnemyAudio>()?.PlayDeath();
+        
         Debug.Log(gameObject.name + " ha muerto.");
 
         // Desactivar la inteligencia artificial.

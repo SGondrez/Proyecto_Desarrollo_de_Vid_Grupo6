@@ -154,6 +154,8 @@ public class EnemyAI : MonoBehaviour
 
     void StartAttack()
     {
+        GetComponent<EnemyAudio>()?.PlayAttack();
+
         isAttacking = true;
         damageApplied = false;
 
@@ -164,7 +166,7 @@ public class EnemyAI : MonoBehaviour
             Mathf.Max(attackWindup, attackDuration);
 
         nextAttackTime = Time.time +
-            Mathf.Max(attackCooldown, attackDuration, attackWindup);
+            Mathf.Max(attackCooldown, attackDuration, attackWindup); 
 
         animator.Play("Attack", 0, 0f);
         currentAnimation = "Attack";

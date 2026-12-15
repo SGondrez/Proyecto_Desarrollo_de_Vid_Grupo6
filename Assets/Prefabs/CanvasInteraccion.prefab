@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6972149072450693597}
   - component: {fileID: 7089151084233555461}
   - component: {fileID: 1666065580831150354}
+  - component: {fileID: 3685452469201887260}
   m_Layer: 5
   m_Name: ButtonExit
   m_TagString: Untagged
@@ -122,6 +123,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 3685452469201887260}
+        m_TargetAssemblyTypeName: ButtonClickAudio, Assembly-CSharp
+        m_MethodName: PlayClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: GameMenuManager, Assembly-CSharp
         m_MethodName: ExitToMenu
@@ -148,6 +161,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   clickSound: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
   volume: 1
+--- !u!114 &3685452469201887260
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 171757427075747177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8bb6149262c79c40b70d3854edf4c38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clickClip: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
+  volume: 0.5
 --- !u!1 &1103955048859907249
 GameObject:
   m_ObjectHideFlags: 0
@@ -1063,6 +1090,7 @@ GameObject:
   - component: {fileID: 383533779458676318}
   - component: {fileID: 9020675167914094565}
   - component: {fileID: 3712044913531302400}
+  - component: {fileID: 8271938757290699632}
   m_Layer: 5
   m_Name: ButtonResume
   m_TagString: Untagged
@@ -1172,6 +1200,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 8271938757290699632}
+        m_TargetAssemblyTypeName: ButtonClickAudio, Assembly-CSharp
+        m_MethodName: PlayClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: GameMenuManager, Assembly-CSharp
         m_MethodName: ResumeGame
@@ -1198,6 +1238,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   clickSound: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
   volume: 1
+--- !u!114 &8271938757290699632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4872378813366795898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8bb6149262c79c40b70d3854edf4c38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clickClip: {fileID: 0}
+  volume: 0.5
 --- !u!1 &5008968920636690013
 GameObject:
   m_ObjectHideFlags: 0
@@ -1211,6 +1265,7 @@ GameObject:
   - component: {fileID: 7843447755422680616}
   - component: {fileID: 8216621466984333077}
   - component: {fileID: 1549176786336954984}
+  - component: {fileID: 6004886724854707039}
   m_Layer: 5
   m_Name: ButtonExit
   m_TagString: Untagged
@@ -1320,6 +1375,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 6004886724854707039}
+        m_TargetAssemblyTypeName: ButtonClickAudio, Assembly-CSharp
+        m_MethodName: PlayClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: GameMenuManager, Assembly-CSharp
         m_MethodName: ExitToMenu
@@ -1346,6 +1413,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   clickSound: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
   volume: 1
+--- !u!114 &6004886724854707039
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5008968920636690013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8bb6149262c79c40b70d3854edf4c38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clickClip: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
+  volume: 0.5
 --- !u!1 &7785954341275353946
 GameObject:
   m_ObjectHideFlags: 0
@@ -1763,6 +1844,7 @@ GameObject:
   - component: {fileID: 2033743721552845955}
   - component: {fileID: 5306967611307040666}
   - component: {fileID: 1117868779962960115}
+  - component: {fileID: 2565087590779906106}
   m_Layer: 5
   m_Name: ButtonRetry
   m_TagString: Untagged
@@ -1872,6 +1954,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
+      - m_Target: {fileID: 2565087590779906106}
+        m_TargetAssemblyTypeName: ButtonClickAudio, Assembly-CSharp
+        m_MethodName: PlayClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: GameMenuManager, Assembly-CSharp
         m_MethodName: RestartLevel
@@ -1898,6 +1992,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   clickSound: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
   volume: 1
+--- !u!114 &2565087590779906106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8978801242923986612}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8bb6149262c79c40b70d3854edf4c38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clickClip: {fileID: 8300000, guid: a1464712c0253b9489a402813412a87f, type: 3}
+  volume: 0.5
 --- !u!1001 &8031038765647560957
 PrefabInstance:
   m_ObjectHideFlags: 0
